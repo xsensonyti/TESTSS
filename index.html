@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Выбор направления обучения</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="category">Помощник абитуриента</p>
+      <h1>Выбор направления обучения</h1>
+      <p>Укажи предметы и виды работы, которые тебе интересны. Система сравнит их с профилями направлений.</p>
+    </header>
+
+    <div class="workspace">
+      <section class="panel" aria-labelledby="profile-title">
+        <h2 id="profile-title">Твои интересы</h2>
+        <p id="scale">0 — не интересно, 5 — очень интересно.</p>
+        <form id="profile" aria-describedby="scale">
+          <div id="criteria"></div>
+          <div class="actions">
+            <button type="submit">Подобрать направления</button>
+            <button type="reset" class="secondary">Сбросить</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="results-title">
+        <h2 id="results-title">Результаты подбора</h2>
+        <div id="results" aria-live="polite"><p>Заполни шкалы и запусти подбор.</p></div>
+      </section>
+    </div>
+
+    <footer>Учебный прототип с демонстрационными профилями. Процент отражает совпадение интересов с профилем, условия поступления определяет университет.</footer>
+  </main>
+</body>
+</html>
