@@ -1,0 +1,42 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #152820;
+  background: #edf2ea;
+  line-height: 1.5;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(68rem, calc(100% - 2rem)); margin: 2rem auto; }
+header { background: #17392e; color: #f4f8ee; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 1rem; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 3.3rem); line-height: 1.13; margin: .4rem 0 .8rem; }
+header > p:last-child { max-width: 37rem; }
+.category { color: #b9dfbc; font-weight: 650; }
+.workspace { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; align-items: start; }
+.panel { min-width: 0; border: 1px solid #d6e0d6; border-radius: 1rem; background: #fff; padding: 1.35rem; }
+h2 { margin-bottom: .45rem; font-size: 1.35rem; }
+#scale, footer { color: #445a4d; }
+.criterion { display: grid; grid-template-columns: 1fr auto; gap: .2rem .8rem; margin-top: .85rem; }
+.criterion label { font-weight: 600; }
+output { color: #275c42; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; margin: 0; grid-column: 1 / -1; accent-color: #2c704f; }
+.actions { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: 1.2rem; }
+button { border: 1px solid #275c42; border-radius: .55rem; background: #275c42; color: #fff; padding: .55rem .85rem; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover { background: #183e2c; }
+button.secondary { background: #fff; color: #275c42; }
+button.secondary:hover { background: #ecf4ed; }
+:focus-visible { outline: 3px solid #975100; outline-offset: 3px; }
+.programs { display: grid; gap: .55rem; margin: .7rem 0 0; padding-left: 1.5rem; }
+.programs li { border-bottom: 1px solid #d6e0d6; padding: 0 0 .55rem .15rem; }
+.programs li:last-child { border-bottom: 0; padding-bottom: 0; }
+.programs h3 { font-size: 1rem; }
+.score { color: #275c42; }
+.details { font-size: .88rem; }
+footer { margin-top: .9rem; font-size: .87rem; }
+
+@media (max-width: 46rem) {
+  main { margin: 1rem auto; }
+  .workspace { grid-template-columns: 1fr; }
+}
