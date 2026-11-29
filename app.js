@@ -24,7 +24,7 @@ for (const criterion of criteria) {
 
   const value = document.createElement('output');
   value.htmlFor = criterion.key;
-  value.value = input.value;
+  value.defaultValue = input.defaultValue;
   input.addEventListener('input', () => value.value = input.value);
 
   row.append(label, value, input);
